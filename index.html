@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/estilos.css">
     <title>Mi Portafolio Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    
 </head>
 <body>
 
@@ -26,13 +28,23 @@
 
     <section id="proyectos">
         <h2>Mis Proyectos</h2>
-        <article>
-            <h3>Proyecto 1</h3>
-            <p>Descripción breve del primer proyecto realizado.</p>
+        
+        <!-- Proyecto 1 con imagen -->
+        <article class="proyecto-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Captura del Proyecto 1">
+            <div class="proyecto-info">
+                <h3>Proyecto 1</h3>
+                <p>Descripción breve del primer proyecto realizado.</p>
+            </div>
         </article>
-        <article>
-            <h3>Proyecto 2</h3>
-            <p>Descripción breve del segundo proyecto realizado.</p>
+
+        <!-- Proyecto 2 con imagen -->
+        <article class="proyecto-card">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Captura del Proyecto 2">
+            <div class="proyecto-info">
+                <h3>Proyecto 2</h3>
+                <p>Descripción breve del segundo proyecto realizado.</p>
+            </div>
         </article>
     </section>
 
@@ -50,20 +62,19 @@
         <p>&copy; 2026. Todos los derechos reservados.</p>
     </footer>
 
-</body>
+    <!-- Botón para abrir el modal -->
+    <button id="btn-contacto" style="cursor: pointer; margin: 20px auto; display: block; padding: 10px 20px; font-family: 'Poppins', sans-serif;">¿Quieres trabajar conmigo?</button>
 
-<!-- Botón para abrir el modal -->
-<button id="btn-contacto" style="cursor: pointer;">¿Quieres trabajar conmigo?</button>
-
-<!-- Estructura del Modal -->
-<div id="modal-contacto" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); justify-content: center; align-items: center;">
-    <div style="background: white; padding: 30px; border-radius: 8px; max-width: 400px; width: 90%; text-align: center;">
-        <h3>Contáctame</h3>
-        <p>Email: damechamba@peru.pe</p>
-        <p>LinkedIn: linkedin.com/in/cuymagico</p>
-        <button id="btn-cerrar">Cerrar</button>
+    <!-- Estructura del Modal -->
+    <div id="modal-contacto" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); justify-content: center; align-items: center;">
+        <div style="background: white; padding: 30px; border-radius: 8px; max-width: 400px; width: 90%; text-align: center; font-family: 'Poppins', sans-serif;">
+            <h3>Contáctame</h3>
+            <p>Email: damechamba@peru.pe</p>
+            <p>LinkedIn: linkedin.com/in/cuymagico</p>
+            <button id="btn-cerrar" style="font-family: 'Poppins', sans-serif; padding: 5px 15px; cursor: pointer;">Cerrar</button>
+        </div>
     </div>
-</div>
 
-<script src="js/codigo.js"></script>
+    <script src="js/codigo.js"></script>
+</body>
 </html>
